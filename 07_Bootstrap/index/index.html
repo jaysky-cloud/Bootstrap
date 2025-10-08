@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+  <!--Head y Bootstrap-->
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio web responsivo con Bootstrap">
+  <meta name="keywords" content="Bootstrap, Sitio Web, SEO, Responsive">
+  <meta name="author" content="Tu Nombre">
+  <title>Mi Sitio Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Iconos Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header style="background: url('../imagenes/header.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+  <h1>D I T H       W O R L D</h1>
+  <p>¡Welcome to the other side!</p>
+</header>
+
+  <!-- MENÚ DE NAVEGACIÓN -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+  <img src="../imagenes/S3.png" alt="Logo" width="40" height="40" class="me-2">
+  Dith World</a><!--Aquí puedes poner un texto o imagen -->
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--P A R T E   I N T E R A C T I V A-->
+  <!-- SECCIÓN CON COLUMNAS -->
+<section class="container my-5">
+  <div class="row text-center">
+
+    <div class="col-md-4">
+      <a href="#whoiam" class="text-decoration-none text-dark">
+        <img src="../imagenes/M1.png" alt="Who I am?" width="60" height="60" class="mb-3">
+        <h3>Who I am?</h3>
+        <p>Presta atención...</p>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="#soyuna" class="text-decoration-none text-dark">
+        <img src="../imagenes/PC.png" alt="Soy una..." width="60" height="60" class="mb-3">
+        <h3>Soy una...</h3>
+        <p>Mi gusto por la tecnología empezó desde los 6 años</p>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="#misfavs" class="text-decoration-none text-dark">
+        <img src="../imagenes/Spo.png" alt="Mis favs" width="60" height="60" class="mb-3">
+        <h3>Mis favs</h3>
+        <p>Adoro que la música esté en mi vida</p>
+      </a>
+    </div>
+  </div>
+</section>
+  <!--F I N    P A R T E   I N T E R A C T I V A-->
+
+  <!-- SECCIÓN CON IMAGEN -->
+  <section class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2>Las primeras impresiones son las más importantes ¿No lo crees? 
+        <img src="../imagenes/univ.png" alt="univ" width="60" height="60" class="mb-3">
+        </h2> 
+        <p>No hay mejor frase para nuestro primer encuentro que... Cada cabeza es un mundo
+          y de eso no tengo ninguna duda.</p><p>Así que... ¡Welcome to the other side!, espero te sientas 
+          muy comodo en mi mundo, tal vez un poco muy extraño al tuyo, maybe muy similar o igual al 
+          que tienes en tu cabecita... Pero este es el ¡DITH WORLD!</p> 
+          <p>He decidido llamarlo así porque "Dith" es el nickname de Judith, y el world es porque 
+          planeo que mi sitio sea donde plasme como funciona mi propio mundo.
+          </p> 
+      </div>
+      <div class="col-md-6">
+        <!--Imagen -->
+        <img src="../imagenes/JB.jpg" alt="Imagen descriptiva" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </section>
+
+<!--BANNER PARA SEPARAR SECCIONES -->
+<header style="background: url('../imagenes/BANNER2.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+</header>
+  
+  <!-- SECCIONES DE INFORMACIÓN DESTINO -->
+<section id="whoiam" class="container my-5">
+  <div class="row align-items-center">
+
+    <!-- Columna izquierda: imagen -->
+    <div class="col-md-6 order-md-1 order-2 text-center">
+      <img src="../imagenes/jaaay.jpeg" alt="Imagen descriptiva" 
+           class="img-fluid rounded shadow whoiam-img">
+    </div>
+
+    <!-- Columna derecha: texto -->
+    <div class="col-md-6 order-md-2 order-1 whoiam-text">
+      <h2>
+        Who I am?
+        <img src="../imagenes/M1.png" alt="Who I am?" width="60" height="60" class="mb-3">
+      </h2>
+
+      <p>Hola, mi nombre es <strong>Judith Andrade Salas</strong>, tengo 20 años y nací el 12 de abril de 2005.  
+      Soy estudiante de <em>Desarrollo de Software Multiplataforma</em> y me apasionan las mariposas.</p>
+
+      <p>Desde muy pequeña he sentido una gran fascinación y asombro por las mariposas. Me encanta la metamorfosis, 
+      me parece increíble ese proceso biológico, me gusta ver cómo cambian las cosas.
+      La transformación me encanta, esa sensación de cambio me gusta; puedo adaptarme fácilmente.
+      Suelo ser una persona muy observadora y analítica, me gusta ver los comienzos y cómo van evolucionando,
+      en todo lo que me es posible observar.</p>
+
+      <p>También me gusta saber cosas sobre el espacio y el universo. Tengo un pequeño gusto hacia lo paranormal y las energías del tarot, me gusta leer sobre los signos zodiacales.
+      Puede que no sea 100% real, pero me gusta. Así como la fantasía, las historias, películas, series o leyendas que
+      hablen sobre fantasmas, brujas, hadas o duendes.</p>
+
+      <p>Me encanta hacer uñitas, diseñarlas y hacer manicura. Me gusta ese pequeño reto de dibujar sobre algo tan reducido
+      como lo son las uñas, ver la satisfacción en las personas de ver sus manitas bonitas por tener las uñitas arregladas.
+      Mis meses favoritos del año son <strong>abril</strong> (por mi cumple), <strong>septiembre</strong> (porque me gusta sentir el cambio de estación) y <strong>octubre</strong>
+      (por spooky season, amo Halloween, me encanta decorar mi casa y dar caramelos). También me encantan los disfraces y el Día de Muertos,
+      sobre todo por el delicioso pan que venden, ya sea solito o, mejor aún, relleno, con un delicioso chocolate caliente.</p>
+
+      <p>Sin duda, <strong>Navidad</strong> es mi favorita. Me encanta ir por la calle viendo las casitas decoradas de Navidad.
+      Desde muy chiquita podía pasar horas observando los nacimientos. Ahora me gusta decorar mi casa junto a mi mamá,
+      mis hermanas y mi papá. ¡Decorar el arbolito sin duda es mi actividad favorita!</p>
+    </div>
+  </div>
+</section>
+
+<!--BANNER PARA SEPARAR SECCIONES -->
+<header style="background: url('../imagenes/BANNER2.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+</header>
+
+<section id="soyuna" class="container my-5">
+  <h2>Soy una... Ingebaby <img src="../imagenes/PC.png" alt="Soy una..." width="60" height="60" class="mb-3"></h2>
+   <p>
+            Como anteriormente pudiste leer soy estudiante de Ingeniería en Desarrollo de Software Multiplataforma, 
+			este es mi segundo año en la carrera.Me gusta esta area de la tecnologia, realmente escogi esta carrera 
+			porque aqui puedo crear desde cero y observar el proceso de transformacion de una pagina en blanco que 
+			termine siendo algo precioso. Estoy en la Universidad Tecnologica de León.
+        </p>
+        <!-- CARRUSEL DE IMÁGENES -->
+<div id="carouselExample" class="carousel slide my-5" data-bs-ride="carousel">
+  <!-- Indicadores (puntos inferiores) -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+  </div>
+
+  <!--Contenedor de las imágenes -->
+  <div class="carousel-inner rounded shadow">
+    <div class="carousel-item active">
+      <img src="../imagenes/Engi11.jpg" class="d-block w-100" alt="Primera imagen">
+    </div>
+    <div class="carousel-item">
+      <img src="../imagenes/Engi3.jpg" class="d-block w-100" alt="Segunda imagen">
+    </div>
+    <div class="carousel-item">
+      <img src="../imagenes/Engi4.jpg" class="d-block w-100" alt="Tercera imagen">
+    </div>
+  </div>
+
+  <!--Botones de control -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+</section>
+
+<!--BANNER PARA SEPARAR SECCIONES -->
+<header style="background: url('../imagenes/BANNER2.jpg') center/cover no-repeat;" 
+  class="text-white text-center p-4">
+</header>
+
+<section id="misfavs" class="container my-5">
+ <h2>Mis Favs <img src="../imagenes/Spo.png" alt="Mis favs" width="60" height="60" class="mb-3"></h2>
+ <p>Si necesito paz y tranquilidad no hay nada mejor que estar en mi habitacion reproduciendo mi playlist favorita
+		con mis artistas favoritos, me gustan demasiados artistas, pero sin duda en mi top 5 se encuentran:</p>
+        <div class="galeria">
+
+            <!-- ARTISTAS FAVORITOS -->
+           <div class="d-flex align-items-start gap-3 my-4 artista-card">
+    
+    <div class="flex-shrink-0">
+        <img src="../imagenes/imagenes/enhypen forever.jpg" alt="Artista 1" width="150" height="150" class="rounded">
+    </div>
+
+    <div class="flex-grow-1">
+        <h2>Enhypen<img src="../imagenes/Vamps.png" alt="Enhaypen" width="60" height="60" class="mb-3"></h2>
+        <p>Me encanta la combinación de sus voces, esa armonia que crean entre la letra,
+        sus voces y la pista es perfecta, ademas del concepto de cada uno de sus MV es increible.
+        Mis canciones preferidas son: <a href="https://open.spotify.com/intl-es/track/5Cb3JSisvjlZhjSfYD6d7C?si=7af53d0e5cb34e2e" target="_blank">Orange Flower</a> 
+        y <a href="https://open.spotify.com/intl-es/track/3gYWGRS64XrGSrjD3vvtga?si=2405d5beb3bc4a26" target="_blank">Moonstruck</a></p>
+      </div>
+    
+</div>
+           <div class="d-flex align-items-start gap-3 my-4 artista-card">
+    
+    <div class="flex-shrink-0">
+        <img src="../imagenes/imagenes/dua.jpg" alt="Artista 2" width="150" height="150" class="rounded">
+    </div>
+
+    <div class="flex-grow-1">
+        <h2>Dua Lipa <img src="../imagenes/kisss.png" alt="DuaLipa" width="60" height="60" class="mb-3"></h2>
+        <p>Es una diosaaaa y su voz es preciosa, hace arte con cada cancion que produce, sin duda es una mujer 
+        que me inspira mucho, sus colaboraciones son las mejores.
+        Algunas de mis canciones favoritas son: <a href="https://open.spotify.com/intl-es/track/5eTNdkstwKaNahHf41fJ9u?si=6ac2cd1e83fe4156" target="_blank">Hotter than Hell</a> ,
+        <a href="https://open.spotify.com/intl-es/track/3PfIrDoz19wz7qK7tYeu62?si=ff48d5a3e1804378" target="_blank">Don't Start Now</a>,
+        <a href="https://open.spotify.com/intl-es/track/7FCfMXYTIiQ9b4hDYs4Iol?si=b9fb236647c74e6a" target="_blank">Be the one</a>,
+         <a href="https://open.spotify.com/intl-es/track/7kJlTKjNZVT26iwiDUVhRm?si=f269e99bb0c9467e" target="_blank">Blow your mint</a> y 
+         <a href="https://open.spotify.com/intl-es/track/3wJVBz7gvGTwTWVAxFa6ny?si=81b42d94926149c1" target="_blank">Fever</a> </p>
+    </div>
+    
+</div>
+
+           <div class="d-flex align-items-start gap-3 my-4 artista-card">
+    
+    <div class="flex-shrink-0">
+        <img src="../imagenes/imagenes/5sos.jpg" alt="Artista 3" width="150" height="150" class="rounded">
+    </div>
+
+    <div class="flex-grow-1">
+        <h2>5 Seconds Of Summer <img src="../imagenes/australia.png" alt="5sos" width="60" height="60" class="mb-3"></h2>
+        <p>Amo esta banda de pop rock, tienen canciones increibles y la forma en que Luke toca la guitarra es divina,
+        me encanta hacer tarea mientras reproduzco Calm y YoungBlood mis album favoritos de ellos.
+        Sin duda mi top tres de canciones de 5SOS son: <a href="https://open.spotify.com/intl-es/track/1pMrGc8rMC5qx0zMak8tkd?si=7dfa44fd08964585" target="_blank">Talk Fast</a> ,
+        <a href="https://open.spotify.com/intl-es/track/2vHfabj6nFebekTYODqntl?si=31fbe9d1de3e4422" target="_blank">Want you Back</a>,
+        <a href="https://open.spotify.com/intl-es/track/4t4OlapTFToGpFKOldh5S2?si=d5f31a59c0e342a1" target="_blank">Thin White Lies</a>,y 
+        <a href="https://open.spotify.com/intl-es/track/66vUuzBvVOfMjWnsABs0jm?si=98109716b9bc4cf3" target="_blank">More</a></p>
+    </div>
+    
+</div>
+</section>
+<!--Fin secciones destino-->
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-black text-white text-center p-3">
+    <p>&copy; 2025 - DITH WORLD | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+/* Cambiar tipografía y colores */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Encabezado */
+header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Secciones */
+section h2 {
+  color: #3f9da0; /* Azul Bootstrap */
+  margin-bottom: 15px;
+}
+#carouselExample {
+  max-width: 700px;   /* ancho máximo */
+  margin: 0 auto;     /* centra el carrusel */
+  border-radius: 15px;
+  overflow: hidden;   /* redondea las esquinas correctamente */
+}
+
+.carousel-inner img {
+  height: 400px;      /* altura del carrusel */
+  object-fit: cover;  /* recorta la imagen sin deformarla */
+}
+
+
+/* Imágenes */
+img {
+  border: 3px solid #ddd;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+  /* Espaciado lateral */
+  #whoiam {
+    padding: 0 40px;
+  }
+
+  /* Imagen más pequeña y centrada */
+  .whoiam-img {
+    max-width: 75%;
+    height: auto;
+    border-radius: 20px;
+    margin: 20px auto;
+  }
+
+  /* Texto con separación */
+  .whoiam-text {
+    padding: 10px 20px;
+  }
+
+  /* Ajuste responsivo: en pantallas pequeñas, texto arriba e imagen abajo */
+  @media (max-width: 767.98px) {
+    #whoiam {
+      padding: 0 20px;
+    }
+
+    .whoiam-img {
+      max-width: 85%;
+    }
+
+    .whoiam-text {
+      text-align: center;
+    }
+  }
+  .banner-separador {
+    /* Elimina cualquier margen o padding del contenedor del banner */
+    margin: 0;
+    padding: 0; 
+    /* Asegura que ocupe todo el ancho si el elemento padre no lo hace */
+    width: 100%;
+    /* Opcional: Centra la imagen si esta es más pequeña que el div */
+    text-align: center;
+}
+
+.banner-separador img {
+    
+    height: 500px; /* Ajusta este valor al grosor deseado */
+    width: 100%; 
+    object-fit: cover; /* Asegura que la imagen cubra todo el espacio sin distorsionarse */
+}
+
